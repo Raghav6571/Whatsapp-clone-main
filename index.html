@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Whatsapp Clone</title>
+</head>
+<body>
+    <!-- LOGIN SCREEN -->
+    <div class="login-wrapper" id="login-screen">
+        <div class="login-box">
+            <div class="login-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/479px-WhatsApp.svg.png" alt="WhatsApp">
+            </div>
+            <h2>Log in to WhatsApp</h2>
+            <p>Enter your name to join.</p>
+            
+            <div class="input-group">
+                <label>Display Name</label>
+                <input type="text" id="username-input" placeholder="e.g. Raghav">
+            </div>
+
+            <div class="input-group">
+                <label>Phone Number (Optional)</label>
+                <input type="number" id="phone-input" placeholder="+91 98765 43210">
+            </div>
+
+            <button id="login-btn">Next</button>
+        </div>
+    </div>
+
+    <div class="app-container">
+        
+        <!-- 1. NAV RAIL (Leftmost Icons) -->
+        <div class="nav-rail">
+            <div class="top-icons">
+                <div class="icon-box active" id="nav-chat" title="Chats"><i class="fas fa-comment-alt"></i></div>
+                <div class="icon-box" id="nav-status" title="Status"><i class="fas fa-circle-notch"></i></div>
+                <div class="icon-box" id="nav-community" title="Communities"><i class="fas fa-users"></i></div>
+            </div>
+            <div class="bottom-icons">
+                <div class="icon-box"><i class="fas fa-cog"></i></div>
+                <div class="img-box" id="nav-profile">
+                    <img id="my-profile-pic" src="img/myprofile.jpg" alt="">
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. SIDEBAR: CHATS -->
+        <aside class="sidebar" id="side-chat">
+            <header class="header">
+                <div class="logo">Chats</div>
+                <div class="icons">
+                    <i class="far fa-edit"></i>
+                    <i class="fas fa-ellipsis-v"></i>
+                </div>
+            </header>
+            <div class="search-box">
+                <div class="input-wrapper">
+                    <i class="fas fa-search"></i>
+                    <!-- Feature: Search ID -->
+                    <input type="text" id="search-input" placeholder="Search or start new chat">
+                </div>
+            </div>
+            <div class="chat-list" id="chat-list">
+                <div class="chat unread" data-user="Raghav">
+                    <div class="img-box"><img src="img/profile-1.png" alt=""></div>
+                    <div class="details">
+                        <div class="chat-head"><h4>Raghav</h4><p class="time">3:15 PM</p></div>
+                        <div class="message"><p>Are you free?</p><b>1</b></div>
+                    </div>
+                </div>
+                <div class="chat unread" data-user="Shivam">
+                    <div class="img-box"><img src="img/profile-2.png" alt=""></div>
+                    <div class="details">
+                        <div class="chat-head"><h4>Shivam</h4><p class="time">5:10 PM</p></div>
+                        <div class="message"><p>Do we have lab today?</p><b>1</b></div>
+                    </div>
+                </div>
+                <div class="chat" data-user="Nirmal">
+                    <div class="img-box"><img src="img/profile-6.jpg" alt=""></div>
+                    <div class="details">
+                        <div class="chat-head"><h4>Nirmal Singh</h4><p class="time">12:30 PM</p></div>
+                        <div class="message"><p>Check the code bro</p></div>
+                    </div>
+                </div>
+                <div class="chat" data-user="Pawan">
+                    <div class="img-box"><img src="img/profile-3.png" alt=""></div>
+                    <div class="details">
+                        <div class="chat-head"><h4>Pawan</h4><p class="time">10:00 PM</p></div>
+                        <div class="message"><p>See you tomorrow</p></div>
+                    </div>
+                </div>
+                <div class="chat" data-user="Omkar">
+                    <div class="img-box"><img src="img/profile-4.png" alt=""></div>
+                    <div class="details">
+                        <div class="chat-head"><h4>Omkar</h4><p class="time">Yesterday</p></div>
+                        <div class="message"><p>How are you?</p></div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- 3. SIDEBAR: STATUS (Full Content) -->
+        <aside class="sidebar hide" id="side-status">
+            <header class="header">
+                <div class="logo">Status</div>
+                <div class="icons">
+                    <i class="fas fa-plus"></i>
+                    <i class="fas fa-ellipsis-v"></i>
+                </div>
+            </header>
+            <div class="chat-list">
+                <div class="chat">
+                    <div class="img-box"><img src="img/myprofile.jpg" alt=""></div>
+                    <div class="details">
+                        <div class="chat-head"><h4>My Status</h4></div>
+                        <div class="message"><p>Click to add status update</p></div>
+                    </div>
+                </div>
+                <div class="section-label">RECENT UPDATES</div>
+                <div class="chat">
+                    <div class="img-box status-ring green"><img src="img/profile-1.png" alt=""></div>
+                    <div class="details"><div class="chat-head"><h4>Raghav</h4></div><div class="message"><p>10 minutes ago</p></div></div>
+                </div>
+                <div class="chat">
+                    <div class="img-box status-ring green"><img src="img/profile-2.png" alt=""></div>
+                    <div class="details"><div class="chat-head"><h4>Shivam</h4></div><div class="message"><p>35 minutes ago</p></div></div>
+                </div>
+                <div class="chat">
+                    <div class="img-box status-ring green"><img src="img/profile-6.jpg" alt=""></div>
+                    <div class="details"><div class="chat-head"><h4>Nirmal Singh</h4></div><div class="message"><p>Today, 11:45 AM</p></div></div>
+                </div>
+                <div class="chat">
+                    <div class="img-box status-ring green"><img src="img/profile-3.png" alt=""></div>
+                    <div class="details"><div class="chat-head"><h4>Pawan</h4></div><div class="message"><p>Today, 10:15 AM</p></div></div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- 4. SIDEBAR: COMMUNITIES (Full Content) -->
+        <aside class="sidebar hide" id="side-community">
+            <header class="header">
+                <div class="logo">Communities</div>
+                <div class="icons">
+                    <i class="fas fa-plus"></i>
+                    <i class="fas fa-ellipsis-v"></i>
+                </div>
+            </header>
+            <div class="chat-list">
+                <div class="chat">
+                    <div class="img-box square main-community">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="details">
+                        <div class="chat-head"><h4>New community</h4></div>
+                    </div>
+                </div>
+
+                <div class="section-label" style="padding-top: 0;">YOUR COMMUNITIES</div>
+
+                <div class="chat">
+                    <div class="img-box square green-bg"><i class="fas fa-users"></i></div>
+                    <div class="details">
+                        <div class="chat-head"><h4>CB PP C++ April 2024</h4><p class="time">Yesterday</p></div>
+                        <div class="message sub-group"><i class="fas fa-bullhorn"></i> Announcements</div>
+                    </div>
+                </div>
+
+                <div class="chat">
+                    <div class="img-box square green-bg"><i class="fas fa-bullhorn"></i></div>
+                    <div class="details">
+                        <div class="chat-head"><h4>Announcements</h4><p class="time">20/10/2025</p></div>
+                        <div class="message"><p>Abhishek: Join the meet...</p></div>
+                    </div>
+                </div>
+
+                <div class="chat">
+                    <div class="img-box square green-bg"><i class="fas fa-laptop-code"></i></div>
+                    <div class="details">
+                        <div class="chat-head"><h4>Tech Classes Bootcamp</h4><p class="time">Tuesday</p></div>
+                        <div class="message"><p>New assignment uploaded</p></div>
+                    </div>
+                </div>
+
+                <div class="chat">
+                    <div class="img-box square green-bg"><i class="fas fa-code"></i></div>
+                    <div class="details">
+                        <div class="chat-head"><h4>Website Dev Bootcamp</h4><p class="time">Tuesday</p></div>
+                        <div class="message"><p>Project deadline extended</p></div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- 5. SIDEBAR: PROFILE (New Feature) -->
+        <aside class="sidebar hide" id="side-profile">
+            <header class="header">
+                <div class="logo">Profile</div>
+            </header>
+            <div class="profile-body">
+                <div class="profile-img-container">
+                    <img id="profile-display-img" src="img/myprofile.jpg" alt="">
+                    <div class="overlay"><i class="fas fa-camera"></i><br>Add profile photo</div>
+                </div>
+
+                <div class="profile-section">
+                    <label>Your Name</label>
+                    <div class="value-wrapper">
+                        <p id="profile-display-name">Me</p>
+                        <i class="fas fa-pen"></i>
+                    </div>
+                </div>
+
+                <div class="profile-section">
+                    <label>About</label>
+                    <div class="value-wrapper">
+                        <p>Hey there! I am using WhatsApp.</p>
+                        <i class="fas fa-pen"></i>
+                    </div>
+                </div>
+
+                <div class="profile-section" id="profile-phone-section">
+                    <label>Phone</label>
+                    <div class="value-wrapper">
+                        <p id="profile-display-phone"></p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- 6. MAIN CHAT WINDOW -->
+        <main class="chat-window" id="chat-box">
+            <div class="welcome-screen" id="welcome-screen">
+                <div class="welcome-img">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/479px-WhatsApp.svg.png" alt="">
+                </div>
+                <h1>WhatsApp Web</h1>
+                <p>Send and receive messages.</p>
+                <p style="margin-top: 10px; font-size: 12px; color: #666;"><i class="fas fa-lock"></i> End-to-end encrypted</p>
+            </div>
+
+            <div class="chat-content hide" id="actual-chat">
+                <header class="chatheader">
+                    <div class="imgcontent">
+                        <div class="imgbox"><img src="img/profile-1.png" alt=""></div>
+                        <h3 id="chat-header-name">Raghav<br><span>Online</span></h3>
+                    </div>
+                    <div class="actionbtns">
+                        <i class="fas fa-search"></i>
+                        <i class="fas fa-paperclip"></i>
+                        <i class="fas fa-ellipsis-v"></i>
+                    </div>
+                </header>
+
+                <div class="messagebox">
+                    <!-- Messages go here -->
+                </div>
+
+                <!-- Feature: Context Menu (Right Click) -->
+                <div class="context-menu hide" id="context-menu">
+                    <ul>
+                        <li id="ctx-reply">Reply</li>
+                        <li id="ctx-copy">Copy</li>
+                        <li id="ctx-star">Star message</li>
+                        <li id="ctx-delete" style="color: #ef5350;">Delete message</li>
+                    </ul>
+                </div>
+
+                <!-- Emoji Picker -->
+                <div class="emoji-picker hide" id="emoji-picker"></div>
+
+                <!-- Feature: Aesthetic Vertical Attachment Menu -->
+                <div class="attachment-menu hide" id="attachment-menu">
+                    <ul class="att-list">
+                        <li class="att-item" id="btn-document">
+                            <span class="att-icon icon-doc"><i class="fas fa-file-alt"></i></span>
+                            <span class="att-text">Document</span>
+                        </li>
+                        <li class="att-item">
+                            <span class="att-icon icon-photo"><i class="fas fa-image"></i></span>
+                            <span class="att-text">Photos & Videos</span>
+                        </li>
+                        <li class="att-item">
+                            <span class="att-icon icon-camera"><i class="fas fa-camera"></i></span>
+                            <span class="att-text">Camera</span>
+                        </li>
+                        <li class="att-item">
+                            <span class="att-icon icon-contact"><i class="fas fa-user"></i></span>
+                            <span class="att-text">Contact</span>
+                        </li>
+                        <li class="att-item">
+                            <span class="att-icon icon-poll"><i class="fas fa-poll"></i></span>
+                            <span class="att-text">Poll</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Hidden File Input -->
+                <input type="file" id="file-input" style="display: none;">
+
+                <div class="messageinput">
+                    <i class="far fa-smile" id="emoji-btn"></i>
+                    <i class="fas fa-plus" id="add-btn" title="Attach"></i> 
+                    <input type="text" placeholder="Type a message">
+                    <!-- Feature: Mic Button -->
+                    <div class="mic" id="mic-btn"><i class="fas fa-microphone"></i></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://kit.fontawesome.com/9e5ba2e3f5.js" crossorigin="anonymous"></script>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
